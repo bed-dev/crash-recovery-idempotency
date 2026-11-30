@@ -1,0 +1,14 @@
+{
+  "design": "C",
+  "dataset": "pilot",
+  "operation": {
+    "name": "increment-counter",
+    "counterId": "1",
+    "amount": "1"
+  },
+  "request": {
+    "requestIdFormat": "UUID",
+    "retryMustReuseOriginalIdAndPayload": true
+  },
+  "notes": "Design C atomic-completion pilot configuration. No measurements are encoded here."
+}

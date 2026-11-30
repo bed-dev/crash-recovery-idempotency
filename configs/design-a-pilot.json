@@ -1,0 +1,14 @@
+{
+  "design": "A",
+  "dataset": "pilot",
+  "operation": {
+    "name": "increment-counter",
+    "counterId": "1",
+    "amount": "1"
+  },
+  "request": {
+    "requestIdFormat": "UUID",
+    "retryMustReuseOriginalIdAndPayload": true
+  },
+  "notes": "Design A memory-only pilot configuration. The process-local completion map is not persisted."
+}

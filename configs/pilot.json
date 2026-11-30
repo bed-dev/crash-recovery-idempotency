@@ -1,0 +1,14 @@
+{
+  "dataset": "pilot",
+  "operation": {
+    "name": "increment-counter",
+    "counterId": "1",
+    "amount": "1"
+  },
+  "request": {
+    "requestIdFormat": "UUID",
+    "retryMustReuseOriginalIdAndPayload": true
+  },
+  "designs": ["memory-only", "separate-completion-transaction", "atomic-completion"],
+  "notes": "Scaffold configuration only. No pilot measurements have been collected."
+}

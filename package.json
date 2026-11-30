@@ -1,0 +1,36 @@
+{
+  "name": "crash-recovery-study",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible research infrastructure for database crash-recovery experiments",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "db:check": "tsx src/database/check.ts",
+    "db:init": "tsx src/database/initialize.ts",
+    "db:test:create": "tsx src/database/create-test-database.ts",
+    "db:test:init": "RESEARCH_TEST_MODE=1 tsx src/database/initialize-test.ts",
+    "start": "tsx src/server.ts",
+    "test:unit": "node --import tsx --test src/common/request.test.ts src/checkpoints/checkpoint.test.ts src/controller/database.test.ts src/database/atomic-operations.test.ts",
+    "test:integration": "RESEARCH_TEST_MODE=1 RESEARCH_ALLOW_TEST_RESET=1 node --import tsx --test --test-concurrency=1 src/experiments/design-a.test.ts src/experiments/design-b.test.ts src/experiments/design-c.test.ts",
+    "experiment:pilot:a": "RESEARCH_DESIGN=A PILOT_CONFIG=configs/design-a-pilot.json RESEARCH_TEST_MODE=1 RESEARCH_ALLOW_TEST_RESET=1 RESEARCH_CHECKPOINTS=1 node --import tsx src/controller/design-b-pilot.ts",
+    "experiment:pilot": "RESEARCH_DESIGN=B RESEARCH_TEST_MODE=1 RESEARCH_ALLOW_TEST_RESET=1 RESEARCH_CHECKPOINTS=1 node --import tsx src/controller/design-b-pilot.ts",
+    "experiment:pilot:c": "RESEARCH_DESIGN=C PILOT_CONFIG=configs/design-c-pilot.json RESEARCH_TEST_MODE=1 RESEARCH_ALLOW_TEST_RESET=1 RESEARCH_CHECKPOINTS=1 node --import tsx src/controller/design-b-pilot.ts",
+    "final:prepare": "tsx src/controller/prepare-final.ts",
+    "source:freeze": "RESEARCH_TEST_MODE=1 tsx src/controller/freeze-source.ts",
+    "pilot:audit": "tsx src/analysis/audit-pilots.ts",
+    "analysis:final": "tsx src/analysis/final-summary.ts",
+    "experiment:final": "RESEARCH_TEST_MODE=1 RESEARCH_ALLOW_TEST_RESET=1 RESEARCH_CHECKPOINTS=1 node --import tsx src/controller/design-b-pilot.ts --execute-final",
+    "source:verify": "tsx src/controller/verify-source.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/pg": "^8.11.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

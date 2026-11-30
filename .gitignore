@@ -1,0 +1,49 @@
+# Node
+node_modules/
+npm-debug.log*
+*.tgz
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Paper drafts and notes
+paper/
+notes/
+docs/
+literature/
+TODO.md
+PLAN.md
+CHANGELOG.md
+HANDOFF.md
+
+# Data analysis artifacts
+figures/
+*.png
+*.pdf
+*.svg
+
+# Build artifacts
+dist/
+build/
+*.js
+!configs/*.js
+!figures/**/*.mjs
+
+# Test artifacts  
+coverage/
+
+# Logs
+*.log
+.claude/

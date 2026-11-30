@@ -1,0 +1,1305 @@
+{
+  "protocolDate": "2026-11-28",
+  "dataset": "final",
+  "seed": 20261128,
+  "randomization": "uint32 LCG a=1664525 c=1013904223 m=2^32; rejection-sampled Fisher-Yates descending",
+  "payload": {
+    "counterId": 1,
+    "amount": 1
+  },
+  "conditions": [
+    {
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetitions": 20
+    },
+    {
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetitions": 20
+    },
+    {
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetitions": 20
+    },
+    {
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetitions": 20
+    },
+    {
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetitions": 20
+    },
+    {
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetitions": 20
+    },
+    {
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetitions": 20
+    },
+    {
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetitions": 20
+    },
+    {
+      "conditionId": "control-A",
+      "design": "A",
+      "checkpoint": "none",
+      "repetitions": 5
+    },
+    {
+      "conditionId": "control-B",
+      "design": "B",
+      "checkpoint": "none",
+      "repetitions": 5
+    },
+    {
+      "conditionId": "control-C",
+      "design": "C",
+      "checkpoint": "none",
+      "repetitions": 5
+    }
+  ],
+  "trials": [
+    {
+      "scheduledExecutionOrder": 1,
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetition": 7
+    },
+    {
+      "scheduledExecutionOrder": 2,
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetition": 18
+    },
+    {
+      "scheduledExecutionOrder": 3,
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetition": 15
+    },
+    {
+      "scheduledExecutionOrder": 4,
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetition": 2
+    },
+    {
+      "scheduledExecutionOrder": 5,
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetition": 8
+    },
+    {
+      "scheduledExecutionOrder": 6,
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetition": 9
+    },
+    {
+      "scheduledExecutionOrder": 7,
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetition": 6
+    },
+    {
+      "scheduledExecutionOrder": 8,
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetition": 14
+    },
+    {
+      "scheduledExecutionOrder": 9,
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetition": 6
+    },
+    {
+      "scheduledExecutionOrder": 10,
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetition": 3
+    },
+    {
+      "scheduledExecutionOrder": 11,
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetition": 11
+    },
+    {
+      "scheduledExecutionOrder": 12,
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetition": 6
+    },
+    {
+      "scheduledExecutionOrder": 13,
+      "conditionId": "control-C",
+      "design": "C",
+      "checkpoint": "none",
+      "repetition": 5
+    },
+    {
+      "scheduledExecutionOrder": 14,
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetition": 14
+    },
+    {
+      "scheduledExecutionOrder": 15,
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetition": 15
+    },
+    {
+      "scheduledExecutionOrder": 16,
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetition": 15
+    },
+    {
+      "scheduledExecutionOrder": 17,
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetition": 4
+    },
+    {
+      "scheduledExecutionOrder": 18,
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetition": 19
+    },
+    {
+      "scheduledExecutionOrder": 19,
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetition": 5
+    },
+    {
+      "scheduledExecutionOrder": 20,
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetition": 8
+    },
+    {
+      "scheduledExecutionOrder": 21,
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetition": 13
+    },
+    {
+      "scheduledExecutionOrder": 22,
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetition": 12
+    },
+    {
+      "scheduledExecutionOrder": 23,
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetition": 6
+    },
+    {
+      "scheduledExecutionOrder": 24,
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetition": 2
+    },
+    {
+      "scheduledExecutionOrder": 25,
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetition": 10
+    },
+    {
+      "scheduledExecutionOrder": 26,
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetition": 4
+    },
+    {
+      "scheduledExecutionOrder": 27,
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetition": 14
+    },
+    {
+      "scheduledExecutionOrder": 28,
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetition": 19
+    },
+    {
+      "scheduledExecutionOrder": 29,
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetition": 1
+    },
+    {
+      "scheduledExecutionOrder": 30,
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetition": 7
+    },
+    {
+      "scheduledExecutionOrder": 31,
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetition": 2
+    },
+    {
+      "scheduledExecutionOrder": 32,
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetition": 9
+    },
+    {
+      "scheduledExecutionOrder": 33,
+      "conditionId": "control-B",
+      "design": "B",
+      "checkpoint": "none",
+      "repetition": 4
+    },
+    {
+      "scheduledExecutionOrder": 34,
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetition": 13
+    },
+    {
+      "scheduledExecutionOrder": 35,
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetition": 14
+    },
+    {
+      "scheduledExecutionOrder": 36,
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetition": 5
+    },
+    {
+      "scheduledExecutionOrder": 37,
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetition": 18
+    },
+    {
+      "scheduledExecutionOrder": 38,
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetition": 16
+    },
+    {
+      "scheduledExecutionOrder": 39,
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetition": 12
+    },
+    {
+      "scheduledExecutionOrder": 40,
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetition": 4
+    },
+    {
+      "scheduledExecutionOrder": 41,
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetition": 7
+    },
+    {
+      "scheduledExecutionOrder": 42,
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetition": 8
+    },
+    {
+      "scheduledExecutionOrder": 43,
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetition": 10
+    },
+    {
+      "scheduledExecutionOrder": 44,
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetition": 2
+    },
+    {
+      "scheduledExecutionOrder": 45,
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetition": 7
+    },
+    {
+      "scheduledExecutionOrder": 46,
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetition": 3
+    },
+    {
+      "scheduledExecutionOrder": 47,
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetition": 4
+    },
+    {
+      "scheduledExecutionOrder": 48,
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetition": 11
+    },
+    {
+      "scheduledExecutionOrder": 49,
+      "conditionId": "control-B",
+      "design": "B",
+      "checkpoint": "none",
+      "repetition": 1
+    },
+    {
+      "scheduledExecutionOrder": 50,
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetition": 16
+    },
+    {
+      "scheduledExecutionOrder": 51,
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetition": 3
+    },
+    {
+      "scheduledExecutionOrder": 52,
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetition": 17
+    },
+    {
+      "scheduledExecutionOrder": 53,
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetition": 18
+    },
+    {
+      "scheduledExecutionOrder": 54,
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetition": 19
+    },
+    {
+      "scheduledExecutionOrder": 55,
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetition": 4
+    },
+    {
+      "scheduledExecutionOrder": 56,
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetition": 15
+    },
+    {
+      "scheduledExecutionOrder": 57,
+      "conditionId": "control-A",
+      "design": "A",
+      "checkpoint": "none",
+      "repetition": 5
+    },
+    {
+      "scheduledExecutionOrder": 58,
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetition": 18
+    },
+    {
+      "scheduledExecutionOrder": 59,
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetition": 1
+    },
+    {
+      "scheduledExecutionOrder": 60,
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetition": 18
+    },
+    {
+      "scheduledExecutionOrder": 61,
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetition": 3
+    },
+    {
+      "scheduledExecutionOrder": 62,
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetition": 13
+    },
+    {
+      "scheduledExecutionOrder": 63,
+      "conditionId": "control-B",
+      "design": "B",
+      "checkpoint": "none",
+      "repetition": 2
+    },
+    {
+      "scheduledExecutionOrder": 64,
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetition": 6
+    },
+    {
+      "scheduledExecutionOrder": 65,
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetition": 2
+    },
+    {
+      "scheduledExecutionOrder": 66,
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetition": 20
+    },
+    {
+      "scheduledExecutionOrder": 67,
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetition": 20
+    },
+    {
+      "scheduledExecutionOrder": 68,
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetition": 20
+    },
+    {
+      "scheduledExecutionOrder": 69,
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetition": 16
+    },
+    {
+      "scheduledExecutionOrder": 70,
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetition": 12
+    },
+    {
+      "scheduledExecutionOrder": 71,
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetition": 20
+    },
+    {
+      "scheduledExecutionOrder": 72,
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetition": 13
+    },
+    {
+      "scheduledExecutionOrder": 73,
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetition": 7
+    },
+    {
+      "scheduledExecutionOrder": 74,
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetition": 19
+    },
+    {
+      "scheduledExecutionOrder": 75,
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetition": 16
+    },
+    {
+      "scheduledExecutionOrder": 76,
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetition": 3
+    },
+    {
+      "scheduledExecutionOrder": 77,
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetition": 19
+    },
+    {
+      "scheduledExecutionOrder": 78,
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetition": 3
+    },
+    {
+      "scheduledExecutionOrder": 79,
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetition": 20
+    },
+    {
+      "scheduledExecutionOrder": 80,
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetition": 12
+    },
+    {
+      "scheduledExecutionOrder": 81,
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetition": 18
+    },
+    {
+      "scheduledExecutionOrder": 82,
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetition": 19
+    },
+    {
+      "scheduledExecutionOrder": 83,
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetition": 5
+    },
+    {
+      "scheduledExecutionOrder": 84,
+      "conditionId": "control-C",
+      "design": "C",
+      "checkpoint": "none",
+      "repetition": 1
+    },
+    {
+      "scheduledExecutionOrder": 85,
+      "conditionId": "control-C",
+      "design": "C",
+      "checkpoint": "none",
+      "repetition": 3
+    },
+    {
+      "scheduledExecutionOrder": 86,
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetition": 5
+    },
+    {
+      "scheduledExecutionOrder": 87,
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetition": 7
+    },
+    {
+      "scheduledExecutionOrder": 88,
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetition": 10
+    },
+    {
+      "scheduledExecutionOrder": 89,
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetition": 14
+    },
+    {
+      "scheduledExecutionOrder": 90,
+      "conditionId": "control-A",
+      "design": "A",
+      "checkpoint": "none",
+      "repetition": 3
+    },
+    {
+      "scheduledExecutionOrder": 91,
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetition": 15
+    },
+    {
+      "scheduledExecutionOrder": 92,
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetition": 12
+    },
+    {
+      "scheduledExecutionOrder": 93,
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetition": 16
+    },
+    {
+      "scheduledExecutionOrder": 94,
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetition": 5
+    },
+    {
+      "scheduledExecutionOrder": 95,
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetition": 13
+    },
+    {
+      "scheduledExecutionOrder": 96,
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetition": 8
+    },
+    {
+      "scheduledExecutionOrder": 97,
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetition": 6
+    },
+    {
+      "scheduledExecutionOrder": 98,
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetition": 18
+    },
+    {
+      "scheduledExecutionOrder": 99,
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetition": 17
+    },
+    {
+      "scheduledExecutionOrder": 100,
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetition": 1
+    },
+    {
+      "scheduledExecutionOrder": 101,
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetition": 8
+    },
+    {
+      "scheduledExecutionOrder": 102,
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetition": 3
+    },
+    {
+      "scheduledExecutionOrder": 103,
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetition": 9
+    },
+    {
+      "scheduledExecutionOrder": 104,
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetition": 16
+    },
+    {
+      "scheduledExecutionOrder": 105,
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetition": 14
+    },
+    {
+      "scheduledExecutionOrder": 106,
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetition": 15
+    },
+    {
+      "scheduledExecutionOrder": 107,
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetition": 18
+    },
+    {
+      "scheduledExecutionOrder": 108,
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetition": 10
+    },
+    {
+      "scheduledExecutionOrder": 109,
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetition": 2
+    },
+    {
+      "scheduledExecutionOrder": 110,
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetition": 10
+    },
+    {
+      "scheduledExecutionOrder": 111,
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetition": 14
+    },
+    {
+      "scheduledExecutionOrder": 112,
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetition": 4
+    },
+    {
+      "scheduledExecutionOrder": 113,
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetition": 7
+    },
+    {
+      "scheduledExecutionOrder": 114,
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetition": 17
+    },
+    {
+      "scheduledExecutionOrder": 115,
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetition": 19
+    },
+    {
+      "scheduledExecutionOrder": 116,
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetition": 5
+    },
+    {
+      "scheduledExecutionOrder": 117,
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetition": 11
+    },
+    {
+      "scheduledExecutionOrder": 118,
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetition": 11
+    },
+    {
+      "scheduledExecutionOrder": 119,
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetition": 4
+    },
+    {
+      "scheduledExecutionOrder": 120,
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetition": 17
+    },
+    {
+      "scheduledExecutionOrder": 121,
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetition": 1
+    },
+    {
+      "scheduledExecutionOrder": 122,
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetition": 19
+    },
+    {
+      "scheduledExecutionOrder": 123,
+      "conditionId": "control-A",
+      "design": "A",
+      "checkpoint": "none",
+      "repetition": 1
+    },
+    {
+      "scheduledExecutionOrder": 124,
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetition": 17
+    },
+    {
+      "scheduledExecutionOrder": 125,
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetition": 15
+    },
+    {
+      "scheduledExecutionOrder": 126,
+      "conditionId": "control-C",
+      "design": "C",
+      "checkpoint": "none",
+      "repetition": 4
+    },
+    {
+      "scheduledExecutionOrder": 127,
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetition": 9
+    },
+    {
+      "scheduledExecutionOrder": 128,
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetition": 1
+    },
+    {
+      "scheduledExecutionOrder": 129,
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetition": 14
+    },
+    {
+      "scheduledExecutionOrder": 130,
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetition": 20
+    },
+    {
+      "scheduledExecutionOrder": 131,
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetition": 12
+    },
+    {
+      "scheduledExecutionOrder": 132,
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetition": 9
+    },
+    {
+      "scheduledExecutionOrder": 133,
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetition": 10
+    },
+    {
+      "scheduledExecutionOrder": 134,
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetition": 8
+    },
+    {
+      "scheduledExecutionOrder": 135,
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetition": 12
+    },
+    {
+      "scheduledExecutionOrder": 136,
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetition": 1
+    },
+    {
+      "scheduledExecutionOrder": 137,
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetition": 16
+    },
+    {
+      "scheduledExecutionOrder": 138,
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetition": 11
+    },
+    {
+      "scheduledExecutionOrder": 139,
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetition": 11
+    },
+    {
+      "scheduledExecutionOrder": 140,
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetition": 13
+    },
+    {
+      "scheduledExecutionOrder": 141,
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetition": 6
+    },
+    {
+      "scheduledExecutionOrder": 142,
+      "conditionId": "control-B",
+      "design": "B",
+      "checkpoint": "none",
+      "repetition": 3
+    },
+    {
+      "scheduledExecutionOrder": 143,
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetition": 10
+    },
+    {
+      "scheduledExecutionOrder": 144,
+      "conditionId": "control-C",
+      "design": "C",
+      "checkpoint": "none",
+      "repetition": 2
+    },
+    {
+      "scheduledExecutionOrder": 145,
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetition": 8
+    },
+    {
+      "scheduledExecutionOrder": 146,
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetition": 11
+    },
+    {
+      "scheduledExecutionOrder": 147,
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetition": 3
+    },
+    {
+      "scheduledExecutionOrder": 148,
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetition": 17
+    },
+    {
+      "scheduledExecutionOrder": 149,
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetition": 6
+    },
+    {
+      "scheduledExecutionOrder": 150,
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetition": 1
+    },
+    {
+      "scheduledExecutionOrder": 151,
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetition": 16
+    },
+    {
+      "scheduledExecutionOrder": 152,
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetition": 9
+    },
+    {
+      "scheduledExecutionOrder": 153,
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetition": 20
+    },
+    {
+      "scheduledExecutionOrder": 154,
+      "conditionId": "control-B",
+      "design": "B",
+      "checkpoint": "none",
+      "repetition": 5
+    },
+    {
+      "scheduledExecutionOrder": 155,
+      "conditionId": "4",
+      "design": "B",
+      "checkpoint": "before_effect_commit",
+      "repetition": 20
+    },
+    {
+      "scheduledExecutionOrder": 156,
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetition": 9
+    },
+    {
+      "scheduledExecutionOrder": 157,
+      "conditionId": "control-A",
+      "design": "A",
+      "checkpoint": "none",
+      "repetition": 4
+    },
+    {
+      "scheduledExecutionOrder": 158,
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetition": 5
+    },
+    {
+      "scheduledExecutionOrder": 159,
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetition": 2
+    },
+    {
+      "scheduledExecutionOrder": 160,
+      "conditionId": "control-A",
+      "design": "A",
+      "checkpoint": "none",
+      "repetition": 2
+    },
+    {
+      "scheduledExecutionOrder": 161,
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetition": 8
+    },
+    {
+      "scheduledExecutionOrder": 162,
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetition": 5
+    },
+    {
+      "scheduledExecutionOrder": 163,
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetition": 12
+    },
+    {
+      "scheduledExecutionOrder": 164,
+      "conditionId": "7",
+      "design": "C",
+      "checkpoint": "before_atomic_commit",
+      "repetition": 13
+    },
+    {
+      "scheduledExecutionOrder": 165,
+      "conditionId": "6",
+      "design": "B",
+      "checkpoint": "after_completion_commit",
+      "repetition": 2
+    },
+    {
+      "scheduledExecutionOrder": 166,
+      "conditionId": "1",
+      "design": "A",
+      "checkpoint": "before_effect_commit",
+      "repetition": 11
+    },
+    {
+      "scheduledExecutionOrder": 167,
+      "conditionId": "2",
+      "design": "A",
+      "checkpoint": "after_effect_commit_before_memory_record",
+      "repetition": 4
+    },
+    {
+      "scheduledExecutionOrder": 168,
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetition": 17
+    },
+    {
+      "scheduledExecutionOrder": 169,
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetition": 7
+    },
+    {
+      "scheduledExecutionOrder": 170,
+      "conditionId": "5",
+      "design": "B",
+      "checkpoint": "after_effect_commit",
+      "repetition": 15
+    },
+    {
+      "scheduledExecutionOrder": 171,
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetition": 9
+    },
+    {
+      "scheduledExecutionOrder": 172,
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetition": 1
+    },
+    {
+      "scheduledExecutionOrder": 173,
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetition": 10
+    },
+    {
+      "scheduledExecutionOrder": 174,
+      "conditionId": "3",
+      "design": "A",
+      "checkpoint": "after_memory_completion_before_response",
+      "repetition": 13
+    },
+    {
+      "scheduledExecutionOrder": 175,
+      "conditionId": "8",
+      "design": "C",
+      "checkpoint": "after_atomic_commit_before_response",
+      "repetition": 17
+    }
+  ]
+}
